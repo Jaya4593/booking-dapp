@@ -1,0 +1,12 @@
+[package]
+name = "oyo_booking"
+version = "1.0.0"
+authors = []
+
+[addresses]
+oyo_addr = "0xa650915bcaadb94623157e0a446b0f438380905f1b359cf01bb2ee132f909548"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-framework.git", rev = "mainnet", subdir = "aptos-framework" }
+
+[dev-dependencies]
